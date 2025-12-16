@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atacadão de Madureira - Curitiba | Artigos Religiosos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        
+        /* Animações Customizadas */
+        @keyframes spin-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes flicker {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(0.95) skewX(2deg); opacity: 0.85; }
+            70% { transform: scale(1.05) skewX(-2deg); opacity: 0.9; }
+        }
+        @keyframes float-y {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.8); opacity: 0.5; }
+            100% { transform: scale(2); opacity: 0; }
+        }
+
+        .animate-spin-slow { animation: spin-slow 15s linear infinite; }
+        .animate-flicker { animation: flicker 2s infinite alternate; }
+        .animate-float { animation: float-y 4s ease-in-out infinite; }
+        .animate-pulse-ring { animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        
+        /* Utilitários de Fundo */
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(239, 68, 68, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(239, 68, 68, 0.05) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800 antialiased overflow-x-hidden">
+
+    <div class="bg-red-700 text-white text-xs font-bold py-2 text-center tracking-wider uppercase">
+        Enviamos para todo o Brasil • Retirada Expressa em Curitiba
+    </div>
+
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-red-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-red-600 rounded-lg flex items-center justify-center text-white shadow-lg shadow-red-500/30">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-extrabold text-slate-900 tracking-tight leading-none">Atacadão de</h1>
+                        <span class="text-red-600 font-bold text-lg uppercase tracking-wider">Madureira</span>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex space-x-10 text-sm font-semibold text-slate-600">
+                    <a href="#inicio" class="hover:text-red-600 transition-colors">Início</a>
+                    <a href="#sobre" class="hover:text-red-600 transition-colors">Nossa Casa</a>
+                    <a href="#produtos" class="hover:text-red-600 transition-colors">Departamentos</a>
+                    <a href="#faq" class="hover:text-red-600 transition-colors">Dúvidas</a>
+                </div>
+
+                <a href="#contato" class="hidden md:inline-flex items-center justify-center px-6 py-3 border border-transparent text-sm font-bold rounded-xl text-white bg-red-600 hover:bg-red-700 transition shadow-lg hover:shadow-red-500/40 transform hover:-translate-y-0.5">
+                    Falar no WhatsApp
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="relative pt-20 pb-32 overflow-hidden bg-slate-50">
+        <div class="absolute inset-0 bg-grid opacity-60"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-16">
+                
+                <div class="w-full lg:w-1/2 space-y-8">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-red-100 text-red-700 rounded-full text-xs font-bold uppercase tracking-wider animate-float">
+                        <span class="w-2 h-2 bg-red-600 rounded-full animate-pulse"></span>
+                        Aberto hoje até as 18:00
+                    </div>
+                    
+                    <h1 class="text-5xl lg:text-7xl font-extrabold text-slate-900 leading-[1.1]">
+                        Sua fé encontra <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-400">morada aqui.</span>
+                    </h1>
+                    
+                    <p class="text-xl text-slate-600 max-w-lg leading-relaxed">
+                        Do Candomblé à Umbanda, artigos católicos e esotéricos. Um espaço de respeito, tradição e acolhimento no centro de Curitiba.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <button class="px-8 py-4 bg-red-600 text-white font-bold rounded-xl shadow-xl shadow-red-500/20 hover:bg-red-700 transition flex items-center justify-center gap-3">
+                            Ver Localização
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        </button>
+                        <button class="px-8 py-4 bg-white text-slate-700 border border-slate-200 font-bold rounded-xl hover:border-red-500 hover:text-red-600 transition flex items-center justify-center gap-3">
+                            Ver Catálogo
+                        </button>
+                    </div>
+
+                    <div class="pt-8 flex items-center gap-6 text-sm font-semibold text-slate-500 border-t border-slate-200">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            4.4 Estrelas no Google
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                            LGBTQ+ Friendly
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-1/2 flex justify-center items-center relative h-[500px]">
+                    <div class="absolute w-[400px] h-[400px] bg-red-100/50 rounded-full blur-[80px]"></div>
+                    
+                    <svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="relative z-10">
+                        <g class="animate-spin-slow" style="transform-origin: 200px 200px;">
+                            <circle cx="200" cy="200" r="160" stroke="#ef4444" stroke-width="2" stroke-dasharray="8 12" opacity="0.4" />
+                            <circle cx="200" cy="200" r="140" stroke="#ef4444" stroke-width="1" stroke-dasharray="4 8" opacity="0.2" />
+                            <circle cx="360" cy="200" r="4" fill="#ef4444" />
+                            <circle cx="40" cy="200" r="4" fill="#ef4444" />
+                            <circle cx="200" cy="40" r="4" fill="#ef4444" />
+                            <circle cx="200" cy="360" r="4" fill="#ef4444" />
+                        </g>
+
+                        <ellipse cx="200" cy="300" rx="60" ry="15" fill="#991b1b" opacity="0.2" />
+                        
+                        <path d="M160 300 V 160 Q 160 150, 170 150 H 230 Q 240 150, 240 160 V 300 H 160" fill="url(#candleGradient)" />
+                        <path d="M160 160 Q 180 170, 200 160 Q 220 150, 240 160 Q 240 150, 230 150 H 170 Q 160 150, 160 160" fill="#fca5a5" />
+                        <ellipse cx="200" cy="155" rx="38" ry="8" fill="#fecaca" />
+
+                        <line x1="200" y1="155" x2="200" y2="135" stroke="#4a0404" stroke-width="3" />
+
+                        <g class="animate-flicker" style="transform-origin: 200px 135px;">
+                            <ellipse cx="200" cy="120" rx="20" ry="30" fill="#fbbf24" opacity="0.3" filter="blur(10px)" />
+                            <path d="M200 135 Q 185 110, 200 80 Q 215 110, 200 135" fill="url(#flameGradient)" />
+                        </g>
+
+                        <defs>
+                            <linearGradient id="candleGradient" x1="160" y1="150" x2="240" y2="300" gradientUnits="userSpaceOnUse">
+                                <stop offset="0" stop-color="#ef4444"/>
+                                <stop offset="1" stop-color="#b91c1c"/>
+                            </linearGradient>
+                            <linearGradient id="flameGradient" x1="200" y1="135" x2="200" y2="80" gradientUnits="userSpaceOnUse">
+                                <stop offset="0" stop-color="#ef4444"/>
+                                <stop offset="0.5" stop-color="#fbbf24"/>
+                                <stop offset="1" stop-color="#fef3c7"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:border-red-200 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-red-100 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Comunidade & Respeito</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Muito mais que uma loja. Somos um ponto de encontro. Orgulhosamente LGBTQ+ Friendly e liderado por mulheres.
+                    </p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:border-red-200 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-red-100 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Variedade Incomparável</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        O estoque mais completo da região. Se você precisa para o seu ritual, nós provavelmente temos na prateleira.
+                    </p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:border-red-200 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-red-100 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Agilidade no Atendimento</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Retirada na porta facilitada e atendimento rápido pelo WhatsApp. Respeitamos o seu tempo e sua urgência.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="produtos" class="py-24 bg-slate-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-red-600 rounded-full blur-[150px] opacity-20 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-slate-700 rounded-full blur-[100px] opacity-20 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-red-500 font-bold uppercase tracking-wider text-sm">Nossos Departamentos</span>
+                <h2 class="text-3xl lg:text-5xl font-extrabold mt-3">Tudo para o seu sagrado</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <a href="#" class="group relative overflow-hidden rounded-3xl bg-slate-800 border border-slate-700 hover:border-red-500 hover:shadow-[0_0_30px_rgba(239,68,68,0.3)] transition-all duration-500 h-80 flex flex-col justify-between p-6">
+                    <div class="absolute inset-0 flex items-center justify-center opacity-80 group-hover:scale-110 transition-transform duration-700">
+                        <svg width="180" height="180" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="60" y="80" width="50" height="100" rx="4" fill="#334155" />
+                            <rect x="65" y="85" width="40" height="90" fill="#cbd5e1" opacity="0.1"/> <path d="M60 80 Q 85 90, 110 80" stroke="#475569" fill="none" stroke-width="2"/> <line x1="85" y1="80" x2="85" y2="70" stroke="#94a3b8" stroke-width="2"/>
+                            <path d="M85 70 Q 75 50, 85 30 Q 95 50, 85 70" fill="#fca5a5" class="animate-flicker" style="transform-origin: 85px 70px;"/>
+
+                            <rect x="130" y="110" width="16" height="70" rx="2" fill="#ef4444" />
+                            <line x1="138" y1="110" x2="138" y2="100" stroke="#94a3b8" stroke-width="2"/>
+                            <path d="M138 100 Q 130 85, 138 70 Q 146 85, 138 100" fill="#fbbf24" class="animate-flicker" style="animation-delay: 0.5s; transform-origin: 138px 100px;"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="relative z-10 mt-auto bg-slate-900/80 backdrop-blur-sm p-4 rounded-xl border border-slate-700/50">
+                        <h3 class="text-xl font-bold text-white mb-1">Velas</h3>
+                        <p class="text-slate-400 text-xs">Votivas, 7 dias, palito e bicolor</p>
+                    </div>
+                </a>
+
+                <a href="#" class="group relative overflow-hidden rounded-3xl bg-slate-800 border border-slate-700 hover:border-red-500 hover:shadow-[0_0_30px_rgba(239,68,68,0.3)] transition-all duration-500 h-80 flex flex-col justify-between p-6">
+                    <div class="absolute inset-0 flex items-center justify-center opacity-80 group-hover:translate-y-[-10px] transition-transform duration-700">
+                        <svg width="180" height="180" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g class="animate-spin-slow" style="transform-origin: 100px 70px;">
+                                <circle cx="100" cy="70" r="50" stroke="#ef4444" stroke-width="1" stroke-dasharray="4 6" opacity="0.5"/>
+                            </g>
+                            
+                            <rect x="60" y="160" width="80" height="20" rx="2" fill="#334155"/>
+                            <rect x="70" y="150" width="60" height="10" fill="#475569"/>
+                            
+                            <path d="M100 50 C 85 50, 75 65, 75 80 C 75 95, 85 105, 90 105 L 70 150 H 130 L 110 105 C 115 105, 125 95, 125 80 C 125 65, 115 50, 100 50 Z" fill="#cbd5e1"/>
+                            <path d="M70 150 L 90 105 Q 100 120, 110 105 L 130 150" fill="#94a3b8" opacity="0.5"/>
+                        </svg>
+                    </div>
+
+                    <div class="relative z-10 mt-auto bg-slate-900/80 backdrop-blur-sm p-4 rounded-xl border border-slate-700/50">
+                        <h3 class="text-xl font-bold text-white mb-1">Imagens</h3>
+                        <p class="text-slate-400 text-xs">Gesso, resina e arte sacra</p>
+                    </div>
+                </a>
+
+                <a href="#" class="group relative overflow-hidden rounded-3xl bg-slate-800 border border-slate-700 hover:border-red-500 hover:shadow-[0_0_30px_rgba(239,68,68,0.3)] transition-all duration-500 h-80 flex flex-col justify-between p-6">
+                    <div class="absolute inset-0 flex items-center justify-center opacity-80">
+                        <svg width="180" height="180" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g class="animate-float">
+                                <path d="M100 160 Q 80 120, 60 80 Q 80 90, 100 100" fill="#334155" stroke="#475569" stroke-width="2"/>
+                                <path d="M60 80 Q 70 60, 90 50 Q 80 90, 60 80" fill="#475569"/>
+                                
+                                <path d="M100 160 Q 120 110, 140 70 Q 120 80, 100 100" fill="#334155" stroke="#475569" stroke-width="2"/>
+                                <path d="M140 70 Q 150 50, 130 40 Q 120 60, 140 70" fill="#64748b"/>
+                                
+                                <path d="M100 160 Q 100 110, 100 60" stroke="#ef4444" stroke-width="2"/>
+                                <ellipse cx="100" cy="60" rx="15" ry="30" fill="#ef4444" opacity="0.2"/>
+                                <path d="M100 30 Q 85 60, 100 90 Q 115 60, 100 30" stroke="#ef4444" stroke-width="1" fill="none"/>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div class="relative z-10 mt-auto bg-slate-900/80 backdrop-blur-sm p-4 rounded-xl border border-slate-700/50">
+                        <h3 class="text-xl font-bold text-white mb-1">Ervas</h3>
+                        <p class="text-slate-400 text-xs">Frescas, secas e defumadores</p>
+                    </div>
+                </a>
+
+                <a href="#" class="group relative overflow-hidden rounded-3xl bg-slate-800 border border-slate-700 hover:border-red-500 hover:shadow-[0_0_30px_rgba(239,68,68,0.3)] transition-all duration-500 h-80 flex flex-col justify-between p-6">
+                    <div class="absolute inset-0 flex items-center justify-center opacity-80 group-hover:rotate-3 transition-transform duration-700">
+                        <svg width="180" height="180" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M40 0 V 80 C 40 140, 160 140, 160 80 V 0" stroke="#475569" stroke-width="1" fill="none"/>
+                            
+                            <circle cx="40" cy="80" r="6" fill="#ef4444"/>
+                            <circle cx="45" cy="100" r="6" fill="#cbd5e1"/>
+                            <circle cx="55" cy="115" r="6" fill="#ef4444"/>
+                            <circle cx="70" cy="130" r="6" fill="#cbd5e1"/>
+                            <circle cx="90" cy="138" r="8" fill="#b91c1c"/> <circle cx="110" cy="135" r="6" fill="#cbd5e1"/>
+                            <circle cx="128" cy="125" r="6" fill="#ef4444"/>
+                            <circle cx="145" cy="110" r="6" fill="#cbd5e1"/>
+                            <circle cx="155" cy="90" r="6" fill="#ef4444"/>
+                            <circle cx="160" cy="70" r="6" fill="#cbd5e1"/>
+                            
+                            <circle cx="90" cy="138" r="3" fill="#fca5a5" opacity="0.5"/>
+                        </svg>
+                    </div>
+
+                    <div class="relative z-10 mt-auto bg-slate-900/80 backdrop-blur-sm p-4 rounded-xl border border-slate-700/50">
+                        <h3 class="text-xl font-bold text-white mb-1">Guias & Paramentos</h3>
+                        <p class="text-slate-400 text-xs">Miçangas, cristais e confecção</p>
+                    </div>
+                </a>
+
+            </div>
+            
+            <div class="mt-12 text-center">
+                 <a href="#contato" class="inline-flex items-center px-6 py-3 rounded-full bg-slate-800 text-red-400 font-semibold hover:bg-slate-700 hover:text-white transition border border-slate-700">
+                    Ver catálogo completo em PDF
+                    <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                 </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-red-50">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="mb-10 flex justify-center text-red-500">
+                <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.0547 15.1953 15.1543 16.7344 14.6504C17.4375 14.4258 17.8965 14.002 17.8965 13.2578C17.8965 12.3535 17.2031 11.5996 16.3086 11.5996C15.4297 11.5996 14.8828 12.0391 14.4648 12.5938L12.4492 11.8398C13.0645 10.1582 14.2812 9.40039 16.4844 9.40039C19.0176 9.40039 20.957 11.332 20.957 13.8867C20.957 17.5254 18.0664 21 15.0039 21L14.017 21ZM6.01562 21L6.01562 18C6.01562 16.0547 7.19531 15.1543 8.73438 14.6504C9.4375 14.4258 9.89648 14.002 9.89648 13.2578C9.89648 12.3535 9.20312 11.5996 8.30859 11.5996C7.42969 11.5996 6.88281 12.0391 6.46484 12.5938L4.44922 11.8398C5.06445 10.1582 6.28125 9.40039 8.48438 9.40039C11.0176 9.40039 12.957 11.332 12.957 13.8867C12.957 17.5254 10.0664 21 7.00391 21L6.01562 21Z"></path></svg>
+            </div>
+            
+            <p class="text-3xl font-medium text-slate-800 italic leading-snug">
+                "Passei na frente e me senti compelida a entrar, porque nunca tinha entrado em uma loja assim... Experiência maravilhosa, loja top e a Ana é muito atenciosa."
+            </p>
+            
+            <div class="mt-8 flex items-center justify-center gap-4">
+                <div class="h-12 w-12 rounded-full bg-red-200 flex items-center justify-center font-bold text-red-800 text-lg">A</div>
+                <div class="text-left">
+                    <div class="font-bold text-slate-900">Ana Ungaretti</div>
+                    <div class="text-sm text-slate-500">Local Guide • 423 avaliações</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-24 bg-white border-t border-slate-100">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900">Perguntas Frequentes</h2>
+            </div>
+            
+            <div class="space-y-4">
+                <details class="group p-6 bg-slate-50 rounded-2xl open:bg-white open:ring-1 open:ring-red-100 open:shadow-lg transition-all">
+                    <summary class="flex justify-between items-center font-bold text-slate-800 cursor-pointer list-none">
+                        Quais são os horários de funcionamento?
+                        <span class="transition group-open:rotate-180">
+                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <p class="text-slate-600 mt-3 group-open:animate-fadeIn">
+                        Funcionamos de segunda a sábado. Durante a semana, fechamos às 18:00. Recomendamos chegar 15 minutos antes para fazer suas compras com calma.
+                    </p>
+                </details>
+
+                <details class="group p-6 bg-slate-50 rounded-2xl open:bg-white open:ring-1 open:ring-red-100 open:shadow-lg transition-all">
+                    <summary class="flex justify-between items-center font-bold text-slate-800 cursor-pointer list-none">
+                        Faz entrega por motoboy?
+                        <span class="transition group-open:rotate-180">
+                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <p class="text-slate-600 mt-3 group-open:animate-fadeIn">
+                        Sim! Fazemos entrega expressa para toda Curitiba. Entre em contato pelo WhatsApp para cotar a taxa para o seu bairro.
+                    </p>
+                </details>
+
+                <details class="group p-6 bg-slate-50 rounded-2xl open:bg-white open:ring-1 open:ring-red-100 open:shadow-lg transition-all">
+                    <summary class="flex justify-between items-center font-bold text-slate-800 cursor-pointer list-none">
+                        Aceitam quais formas de pagamento?
+                        <span class="transition group-open:rotate-180">
+                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                        </span>
+                    </summary>
+                    <p class="text-slate-600 mt-3 group-open:animate-fadeIn">
+                        Aceitamos Pix, cartões de crédito e débito, e dinheiro. Parcelamos compras maiores (consulte condições no balcão).
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <div class="order-2 lg:order-1">
+                    <h2 class="text-3xl font-bold mb-8">Venha nos visitar</h2>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center border border-slate-700">
+                                <svg class="h-6 w-6 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-lg font-bold">Endereço</h3>
+                                <p class="text-slate-400 mt-1">R. Saldanha Marinho, 76<br>Centro, Curitiba - PR, 80410-150</p>
+                                <a href="#" class="text-red-400 text-sm mt-2 inline-block hover:underline">Abrir no Waze →</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center border border-slate-700">
+                                <svg class="h-6 w-6 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-lg font-bold">Funcionamento</h3>
+                                <p class="text-slate-400 mt-1">Segunda a Sexta: 09:00 - 18:00<br>Sábado: 09:00 - 13:00</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center border border-slate-700">
+                                <svg class="h-6 w-6 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-lg font-bold">Telefone / WhatsApp</h3>
+                                <p class="text-slate-400 mt-1 text-2xl font-medium">(41) 3238-4089</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-1 lg:order-2 w-full h-[400px] bg-slate-800 rounded-3xl relative overflow-hidden shadow-2xl border border-slate-700">
+                    <svg class="w-full h-full object-cover" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <pattern id="gridMap" width="40" height="40" patternUnits="userSpaceOnUse">
+                                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="1"/>
+                            </pattern>
+                        </defs>
+                        <rect width="100%" height="100%" fill="#1e293b"/>
+                        <rect width="100%" height="100%" fill="url(#gridMap)"/>
+                        
+                        <path d="M -50 300 L 850 300" stroke="#475569" stroke-width="12" />
+                        <path d="M 400 -50 L 400 650" stroke="#475569" stroke-width="12" />
+                        
+                        <rect x="250" y="150" width="100" height="100" fill="#334155" opacity="0.5"/>
+                        <rect x="450" y="350" width="120" height="80" fill="#334155" opacity="0.5"/>
+                        <rect x="100" y="350" width="120" height="120" fill="#334155" opacity="0.3"/>
+                        <rect x="500" y="100" width="80" height="150" fill="#334155" opacity="0.4"/>
+                        
+                        <g transform="translate(400, 300)">
+                            <circle r="20" fill="#ef4444" opacity="0.2">
+                                <animate attributeName="r" from="20" to="100" dur="2s" repeatCount="indefinite"/>
+                                <animate attributeName="opacity" from="0.6" to="0" dur="2s" repeatCount="indefinite"/>
+                            </circle>
+                             <circle r="40" fill="#ef4444" opacity="0.1">
+                                <animate attributeName="r" from="40" to="150" dur="2.5s" repeatCount="indefinite"/>
+                                <animate attributeName="opacity" from="0.4" to="0" dur="2.5s" repeatCount="indefinite"/>
+                            </circle>
+                            
+                            <g class="animate-float">
+                                <path d="M0 0 L-15 -40 Q0 -60 15 -40 Z" fill="#dc2626"/>
+                                <circle cx="0" cy="-40" r="10" fill="white"/>
+                                <circle cx="0" cy="-40" r="4" fill="#dc2626"/>
+                            </g>
+                            <ellipse cx="0" cy="5" rx="10" ry="3" fill="black" opacity="0.3">
+                                <animate attributeName="rx" values="10;5;10" dur="4s" repeatCount="indefinite"/>
+                            </ellipse>
+                        </g>
+                    </svg>
+                    
+                    <div class="absolute bottom-6 left-6 right-6 p-4 bg-slate-900/90 backdrop-blur-md rounded-xl border border-slate-700 flex justify-between items-center">
+                        <div>
+                            <p class="text-xs text-slate-400 font-bold uppercase">Localização Atual</p>
+                            <p class="text-white font-bold">R. Saldanha Marinho, 76</p>
+                        </div>
+                        <a href="#" class="bg-red-600 hover:bg-red-700 text-white p-2 rounded-lg transition">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0121 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 pt-16 pb-8 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <h3 class="text-white text-xl font-bold mb-4">Atacadão de Madureira</h3>
+                    <p class="max-w-sm mb-6">A referência em artigos religiosos de Curitiba. Há anos servindo a comunidade com respeito, diversidade e amor pela fé.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-slate-400 hover:text-white transition"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg></a>
+                        <a href="#" class="text-slate-400 hover:text-white transition"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.072 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4">Navegação</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-red-500 transition">Início</a></li>
+                        <li><a href="#" class="hover:text-red-500 transition">Sobre</a></li>
+                        <li><a href="#" class="hover:text-red-500 transition">Produtos</a></li>
+                        <li><a href="#" class="hover:text-red-500 transition">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4">Atendimento</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li>(41) 3238-4089</li>
+                        <li>contato@atacadaodemadureira.com.br</li>
+                        <li>Seg a Sex: 9h às 18h</li>
+                        <li>Sáb: 9h às 13h</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm">
+                <p>&copy; 2025 Atacadão de Madureira. Todos os direitos reservados.</p>
+                <div class="mt-4 md:mt-0 flex gap-4">
+                    <a href="#" class="hover:text-white">Termos de Uso</a>
+                    <a href="#" class="hover:text-white">Privacidade</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
